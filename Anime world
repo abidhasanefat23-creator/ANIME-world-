@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>amar prothom site</title>
+  <style>
+    body{font-family:system-ui,Arial;max-width:900px;margin:40px auto;padding:20px}
+    header{display:flex;justify-content:space-between;align-items:center}
+    h1{margin:0}
+    nav a{margin-left:12px;text-decoration:none;color:#0b67c2}
+    .card{border:1px solid #eee;padding:16px;border-radius:8px;margin-top:16px}
+    footer{margin-top:28px;color:#666;font-size:14px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Amar Website</h1>
+    <nav><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <section class="card" id="about">
+    <h2>স্বাগতম!</h2>
+    <p>এটি একটি ফ্রি স্ট্যাটিক সাইট টেমপ্লেট — GitHub Pages/Netlify/Local-এ চালাতে পারবেন।</p>
+  </section>
+
+  <section class="card" id="contact">
+    <h2>যোগাযোগ</h2>
+    <p>ইমেইল: youremail@example.com</p>
+  </section>
+
+  <footer>
+    © ২০২৫ — আপনার নাম
+  </footer>
+</body>
+</html>
